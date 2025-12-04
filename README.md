@@ -25,7 +25,7 @@ Project Natour is a web application for discovering and booking tours. Users can
 1. Clone the repository:
 
    ```bash
-   git clone <repo-url> "c:\Users\ravis\Desktop\Project Natour"
+   git clone <repo-url> "c:\Users\Desktop\Project Natour"
    cd "c:\Users\ravis\Desktop\Project Natour"
    ```
 
